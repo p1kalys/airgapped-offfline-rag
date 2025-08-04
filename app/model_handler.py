@@ -92,8 +92,8 @@ class ModelHandler:
             stop=["Human:", "\n"],
             echo=False,
             stream=True,
-            temperature=0.7,
-            top_p=0.95,
+            temperature=0.3,
+            top_p=0.9,
             repeat_penalty=1.1
         ):
             tokens_generated += 1
